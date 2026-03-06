@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-arena-white text-arena-dark font-sans;
+  }
+
+  ::selection {
+    @apply bg-arena-gold/20 text-arena-dark;
+  }
+}
+
+@layer components {
+  .arena-container {
+    @apply max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .arena-section {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  .arena-heading {
+    @apply font-display font-medium tracking-tight;
+  }
+
+  .arena-label {
+    @apply text-caption uppercase tracking-widest text-arena-stone font-medium;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-arena-beige rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-arena-stone;
+}
